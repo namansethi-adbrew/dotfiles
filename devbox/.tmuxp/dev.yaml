@@ -1,0 +1,38 @@
+session_name: dev
+windows:
+- focus: 'true'
+  layout: b49d,242x61,0,0,0
+  options: {}
+  panes:
+  - focus: 'true'
+    shell_command: bash
+  start_directory: /home/naman/adbrew_everything
+  window_name: bash
+- layout: b49e,242x61,0,0,1
+  options: {}
+  panes:
+  - focus: 'true'
+    shell_command: bash
+  start_directory: /home/naman/adbrew_everything
+  window_name: bash
+- layout: b49f,242x61,0,0,2
+  options: {}
+  panes:
+  - focus: 'true'
+    shell_command: bash
+  start_directory: /home/naman/adbrew_everything
+  window_name: bash
+- layout: b4a0,242x61,0,0,3
+  options: {}
+  panes:
+  - focus: 'true'
+    shell_command: bash
+  start_directory: /home/naman/adbrew_everything
+  window_name: bash
+- layout: b4a1,242x61,0,0,4
+  options: {}
+  panes:
+  - focus: 'true'
+    shell_command: bash
+  start_directory: /home/naman/adbrew_everything
+  window_name: bash
